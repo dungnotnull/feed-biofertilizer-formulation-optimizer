@@ -1,0 +1,11 @@
+{
+  "problem_type": "biofertilizer",
+  "species_or_crop": "biofertilizer",
+  "ingredients": ["compost", "manure"],
+  "target_cn_ratio": 20.0,
+  "prices_usd_kg": {
+    "compost": 0.05,
+    "manure": 0.04
+  },
+  "notes": "Bio-fertilizer blend targeting C:N ratio of 20:1"
+}

@@ -1,0 +1,12 @@
+{
+  "problem_type": "feed",
+  "species_or_crop": "broiler",
+  "growth_stage": "starter",
+  "ingredients": ["maize", "soybean_meal_44", "fishmeal"],
+  "prices_usd_kg": {
+    "maize": 0.30,
+    "soybean_meal_44": 0.55,
+    "fishmeal": 1.50
+  },
+  "notes": "Broiler starter ration: least-cost formulation meeting NRC energy/protein targets"
+}

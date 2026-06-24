@@ -1,0 +1,27 @@
+{
+  "problem_type": "substitution",
+  "species_or_crop": "broiler",
+  "growth_stage": "starter",
+  "ingredients": ["maize", "soybean_meal_44", "fishmeal", "limestone", "salt"],
+  "existing_ration": {
+    "maize": 60.0,
+    "soybean_meal_44": 30.0,
+    "fishmeal": 8.0,
+    "limestone": 1.5,
+    "salt": 0.5
+  },
+  "price_changes": {
+    "soybean_meal_44": 0.90
+  },
+  "alternatives": ["sunflower_meal", "cottonseed_meal"],
+  "prices_usd_kg": {
+    "maize": 0.30,
+    "soybean_meal_44": 0.90,
+    "sunflower_meal": 0.35,
+    "cottonseed_meal": 0.40,
+    "fishmeal": 1.50,
+    "limestone": 0.05,
+    "salt": 0.20
+  },
+  "notes": "Soybean meal price spike: find least-cost substitution holding lysine/methionine constraints"
+}

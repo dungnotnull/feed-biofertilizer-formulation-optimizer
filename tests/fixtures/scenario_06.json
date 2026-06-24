@@ -1,0 +1,13 @@
+{
+  "problem_type": "feed",
+  "species_or_crop": "dairy_cattle",
+  "growth_stage": "lactating",
+  "ingredients": ["maize", "soybean_meal_44", "cottonseed_meal", "wheat_bran"],
+  "prices_usd_kg": {
+    "maize": 0.30,
+    "soybean_meal_44": 0.55,
+    "cottonseed_meal": 0.40,
+    "wheat_bran": 0.22
+  },
+  "notes": "Dairy cow ration must avoid gossypol anti-nutrient ceiling from cottonseed meal"
+}

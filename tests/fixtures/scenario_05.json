@@ -1,0 +1,21 @@
+{
+  "problem_type": "score_existing",
+  "species_or_crop": "broiler",
+  "growth_stage": "starter",
+  "ingredients": ["maize", "soybean_meal_44", "fishmeal", "limestone", "salt"],
+  "existing_ration": {
+    "maize": 55.0,
+    "soybean_meal_44": 32.0,
+    "fishmeal": 10.0,
+    "limestone": 2.0,
+    "salt": 1.0
+  },
+  "prices_usd_kg": {
+    "maize": 0.30,
+    "soybean_meal_44": 0.55,
+    "fishmeal": 1.50,
+    "limestone": 0.05,
+    "salt": 0.20
+  },
+  "notes": "Score existing ration against NRC framework and show cost saving from reformulation"
+}
